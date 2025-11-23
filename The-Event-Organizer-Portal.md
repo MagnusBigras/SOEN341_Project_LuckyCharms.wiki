@@ -8,3 +8,12 @@ This portal acts as a hub for event organizers. It provides event organizers the
 First click on the create button, the one on the top right of the screen or on the side bar. This will take you to the event creation form. In order to create an event, fill out the form, providing information regarding your event such as the date, location and price. After submitting the form, you will prompted to the dashboard which will display your newly created event!
 
 <img width="1800" height="500" alt="image"  alt="image" src="https://github.com/user-attachments/assets/b8e9b3fd-b63f-43d2-8c2a-33f997d9dcdd" />
+
+Through the events dashboard you can click on the gear icon in the case you need to edit information associated with the event. Toggling the visibly will determine if it is visible to students.
+
+ # How Do I See Metrics Related to My Event?
+
+While on the dashboard, click on the analytics button. This will bring you to the analytics dashboard related to that event. This includes the total revenue accumulated, the number of attendees and the attendance rate of the event. These values are the most up to date results, which get updated as users claim and purchase tickets.
+
+<img width="1800" height="500" alt="image" src="https://github.com/user-attachments/assets/cfe67923-f218-4703-a7ee-3192d7a4209f" />
+  
