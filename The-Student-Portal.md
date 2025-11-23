@@ -11,3 +11,7 @@ After finding an event that looks interesting, you can click on the "View detail
 
  
 <img width="349" height="321" alt="image" src="https://github.com/user-attachments/assets/fefb7b84-e0dc-4a47-bddd-300045a3132d" />
+
+After viewing the details of the event, you can press the claim ticket button to obtain a ticket in the case of a free ticket. If tickets are available, you should get a confirmation message at the top of the screen!
+<img width="948" height="92" alt="image" src="https://github.com/user-attachments/assets/899d2a4b-3fe8-467d-ab1d-316d8b676a26" />
+
