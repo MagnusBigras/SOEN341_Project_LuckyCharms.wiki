@@ -27,5 +27,6 @@ Through the event dashboard, click on the tools button on the event you would li
 
 To see feedback submitted by users, simply navigate to the feedback section of the app through the side bar. This page hosts the feedback, comments and ratings of all the events you have hosted. 
 
-<img width="1800" height="500" alt="image" src="https://github.com/user-attachments/assets/c8fcd5b6-a2eb-4905-af89-38aeb7c554c9" />
+<img width="735" height="461" alt="image" src="https://github.com/user-attachments/assets/ff4d5d59-f8c2-4cd6-a0f6-f98125e98453" />
+
  
